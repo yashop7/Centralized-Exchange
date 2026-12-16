@@ -1,8 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="32" height="32">
-  <!-- Charcoal tile with the machined hairline, one orange arrowhead pointing up-right -->
+  <!-- Charcoal tile with the machined hairline, two offset slashes: white and orange -->
   <rect width="32" height="32" rx="8" fill="#171717"/>
   <rect x="0.5" y="0.5" width="31" height="31" rx="7.5" fill="none" stroke="#ffffff" stroke-opacity="0.08"/>
-  <g transform="rotate(45 16 16) translate(4 4)">
-    <polygon points="12 2 19 21 12 17 5 21 12 2" fill="#fc4c01" stroke="#fc4c01" stroke-width="1.6" stroke-linejoin="round"/>
+  <g transform="translate(5 5) scale(0.34375)">
+    <path d="M19 18H32L21 58H8Z" fill="#ffffff"/>
+    <path d="M43 6H56L45 46H32Z" fill="#fc4c01"/>
   </g>
 </svg>
